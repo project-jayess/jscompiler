@@ -1,0 +1,23 @@
+{
+  "name": "jscompiler",
+  "version": "0.2.0",
+  "private": true,
+  "jayess": {
+    "icon": "assets/jayess_logo_256x256.png"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "assets",
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "build": "node bin/build-app.js"
+  },
+  "dependencies": {
+    "jayesstorust": "^0.2.0"
+  }
+}
